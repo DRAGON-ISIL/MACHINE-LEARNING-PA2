@@ -7,7 +7,7 @@ import seaborn as sns
 st.set_page_config(page_title="COVID-19 Perú ML", layout="wide")
 st.title("📊 Dashboard Epidemiológico & Predicción ML - Perú")
 st.markdown("[🔗 Haz clic aquí para ver el Cuaderno de Código en Google Colab (Modo Lector)](https://colab.research.google.com/drive/1WWmOw-axUEliGbsdHxteNPSzwQ4icoNM?usp=sharing")
-st.markdown("Este sistema interactivo consume los datos procesados y los modelos entrenados en Google Colab.")
+st.markdown("ALUMNO: OSCAR KEVIN ANTICONA CORDOVA.")
 st.set_page_config(page_title="COVID-19 Perú ML", layout="wide")
 st.title("📊 Dashboard Epidemiológico & Predicción ML - Perú")
 st.markdown("Este sistema interactivo consume los datos procesados y los modelos entrenados en Google Colab.")
